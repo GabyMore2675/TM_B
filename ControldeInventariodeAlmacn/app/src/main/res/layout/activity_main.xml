@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp"
+        android:layout_marginTop="60dp">
+
+        <EditText
+            android:id="@+id/edtCodigo"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Código"
+            android:inputType="number"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/edtDescripcion"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Descripción"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/edtStockActual"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Stock Actual"
+            android:inputType="number"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/edtStockMinimo"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Stock Mínimo"
+            android:inputType="number"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnInsertar"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="INSERTAR"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnActualizar"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="ACTUALIZAR DESCRIPCIÓN"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnEliminar"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="ELIMINAR"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp"
+        android:layout_marginTop="60dp">
+
+        <EditText
+            android:id="@+id/edtId"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="ID Libro"
+            android:inputType="number"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/edtTitulo"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Título"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/edtDias"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:hint="Días Prestado"
+            android:inputType="number"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnInsertar"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="INSERTAR"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnActualizar"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="ACTUALIZAR TÍTULO"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnEliminar"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="ELIMINAR"/>
+
+    </LinearLayout>
+
+</ScrollView>
