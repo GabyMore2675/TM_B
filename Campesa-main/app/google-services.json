@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "314018642089",
+    "project_id": "campesa-c2ab1",
+    "storage_bucket": "campesa-c2ab1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314018642089:android:792280c42d64c09a0391b8",
+        "android_client_info": {
+          "package_name": "com.example.campesa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLOYb1Xrbmjn_7QPQDxNusEW-LBEGprVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

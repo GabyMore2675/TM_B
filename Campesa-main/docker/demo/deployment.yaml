@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: campesa-web
+  namespace: "2022101182"
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: campesa-web
+  template:
+    metadata:
+      labels:
+        app: campesa-web
+    spec:
+      containers:
+        - name: campesa-web
+          image: gabriela785/medicore-erp:v1
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 80
